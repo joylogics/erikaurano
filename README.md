@@ -99,7 +99,9 @@ s3://enthusiate.com/erika/website/
 
 Set `etsy_url` in a painting's front matter (`content/art/drawings/*.md`) to show a
 "Buy a print on Etsy" button on its page and a tile on `/art/shop/`. Remove it to
-delist. The shop-wide link is `params.etsyShop` in `config.toml`.
+delist. Add `etsy_framed_url` for a framed version; it shows as a second link in both
+places. Use `https://erikaurano.etsy.com/listing/...` links: Etsy's Share & Save fee
+rebate only applies to links on the shop's own subdomain. The shop-wide link is `params.etsyShop` in `config.toml`.
 
 ### Website Deployment
 

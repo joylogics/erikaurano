@@ -23,8 +23,10 @@ theme = "erikaurano-theme"
   # LinkedIn (replaces the template's Instagram icon in the header)
   linkedin = "https://www.linkedin.com/in/erikaurano/"
 
-  # Etsy shop. Individual prints are linked with `etsy_url` on content/art/drawings/*.md.
-  etsyShop = "https://www.etsy.com/shop/ErikaUrano"
+  # Etsy shop. Share & Save only credits links on the erikaurano.etsy.com domain.
+  # Individual prints are linked with `etsy_url` and
+  # `etsy_framed_url` on content/art/drawings/*.md.
+  etsyShop = "https://erikaurano.etsy.com"
 
   # Contact form endpoint (Formspree, pointed at hello@erikaurano.com).
   formspree = "https://formspree.io/f/mbdndkav"
