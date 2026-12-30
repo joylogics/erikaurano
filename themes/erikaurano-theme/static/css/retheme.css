@@ -347,6 +347,26 @@ body.home .header-title:hover { color: var(--ink); }
   opacity: 1;
   background: linear-gradient(to top, rgba(0,0,0,0.65) 0%, rgba(0,0,0,0) 45%);
 }
+.shop-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1.25rem;
+  margin: 0.6rem 0 0;
+  font-size: 0.9rem;
+}
+.shop-links a {
+  white-space: nowrap;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.art-buy {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
 .shop-more,
 .art-buy {
   text-align: center;
